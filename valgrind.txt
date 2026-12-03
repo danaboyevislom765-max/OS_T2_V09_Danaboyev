@@ -1,0 +1,38 @@
+$ valgrind --leak-check=full ./main   # Oddiy kiritish
+==665== Memcheck, a memory error detector
+==665== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==665== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==665== Command: ./main
+==665== 
+Satr kiriting: Men C o'rganaman
+So'zlar soni: 3
+  words[0] = "Men" (uzunligi 3, manzil 0x4a7d9d0)
+  words[1] = "C" (uzunligi 1, manzil 0x4a7da20)
+  words[2] = "o'rganaman" (uzunligi 10, manzil 0x4a7da70)
+==665== 
+==665== HEAP SUMMARY:
+==665==     in use at exit: 0 bytes in 0 blocks
+==665==   total heap usage: 8 allocs, 8 frees, 2,137 bytes allocated
+==665== 
+==665== All heap blocks were freed -- no leaks are possible
+==665== 
+==665== For lists of detected and suppressed errors, rerun with: -s
+==665== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+
+$ valgrind --leak-check=full ./main   # Xato kiritish (bo'sh qator)
+==666== Memcheck, a memory error detector
+==666== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==666== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==666== Command: ./main
+==666== 
+Satr kiriting:      
+Xato: satrda birorta ham so'z yo'q.
+==666== 
+==666== HEAP SUMMARY:
+==666==     in use at exit: 0 bytes in 0 blocks
+==666==   total heap usage: 3 allocs, 3 frees, 2,064 bytes allocated
+==666== 
+==666== All heap blocks were freed -- no leaks are possible
+==666== 
+==666== For lists of detected and suppressed errors, rerun with: -s
+==666== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
